@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Firebase App</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 10px;
+      width: 320px;
+      text-align: center;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .signup { background: #22c55e; }
+    .login { background: #3b82f6; }
+    .google { background: #ef4444; }
+    .logout { background: #64748b; }
+
+    ul {
+      margin-top: 15px;
+      text-align: left;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h2>Auth + Notes</h2>
+
+    <input id="emailInput" placeholder="Email">
+    <input id="passwordInput" type="password" placeholder="Password">
+
+    <button class="signup" id="signup">Signup</button>
+    <button class="login" id="login">Login</button>
+    <button class="google" id="google">Google Login</button>
+    <button class="logout" id="logout">Logout</button>
+
+    <hr>
+
+    <input id="noteInput" placeholder="Enter note">
+    <button id="addNote">Add Note</button>
+
+    <ul id="notesList"></ul>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
