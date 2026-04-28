@@ -34,3 +34,5 @@ build/
 
 # Cache
 .cache/
+#firebase/
+firebase.js
